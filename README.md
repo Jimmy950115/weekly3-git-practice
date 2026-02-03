@@ -1,2 +1,3 @@
-weekly 3 Git Practice
-0
+Hellow World!
+Congratulations on compleing this week's asstgnment!
+
